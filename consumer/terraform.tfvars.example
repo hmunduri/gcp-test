@@ -1,0 +1,16 @@
+project_id   = "my-gcp-project"
+region       = "us-central1"
+zone         = "us-central1-a"
+
+filestore_name = "app-filestore"
+tier           = "ENTERPRISE"
+
+network_name = "projects/my-host-project/global/networks/my-vpc"
+
+psc_subnetworks = [
+  "projects/my-host-project/regions/us-central1/subnetworks/psc-subnet-a",
+]
+
+file_share_name        = "share1"
+file_share_capacity_gb = 1024
+allowed_client_cidrs   = ["10.0.0.0/8"]
